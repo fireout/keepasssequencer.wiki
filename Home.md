@@ -6,4 +6,5 @@ keepasssequencer is a word sequence generator for keepass.  It basically allows 
 IOC is the most up to date, usable, branch.  It should be merge to master as soon as more tests are completed.
 
 #Documentation
+Installing the word sequencer is simple. Follow the [[installation instruction|installation]] for more details.
 The documentation for the user interface is still under construction as the user interface itself is also under construction.  One can have a look at the [[advanced configuration|advanced-configuration]] if they want to use the XML configuration for configuring the sequencer
