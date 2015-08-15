@@ -5,3 +5,5 @@ keepasssequencer is a word sequence generator for keepass.  It basically allows 
 #Source Status
 IOC is the most up to date, usable, branch.  It should be merge to master as soon as more tests are completed.
 
+#Documentation
+The documentation for the user interface is still under construction as the user interface itself is also under construction.  One can have a look at the [[advanced configuration|advanced-configuration]] if they want to use the XML configuration for configuring the sequencer
