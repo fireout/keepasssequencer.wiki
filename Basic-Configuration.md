@@ -1,0 +1,1 @@
+TODO: screenshots and step-by-step instructions for using the configuration GUI. Most people are not going to want to edit the XML config file!
