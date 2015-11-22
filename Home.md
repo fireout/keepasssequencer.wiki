@@ -7,5 +7,5 @@ Repo should be organized using [gitflow](http://nvie.com/posts/a-successful-git-
 As of November 2015, feature/UI will be merge into develop next
 
 #Documentation
-Installing the word sequencer is simple. Follow the [[installation instruction|installation]] for more details.
-The documentation for the user interface is still under construction as the user interface itself is also under construction.  One can have a look at the [[advanced configuration|advanced-configuration]] if they want to use the XML configuration for configuring the sequencer
+Installing the word sequencer is simple. Follow the [[installation instruction|1.-installation]] for more details.
+The documentation for the user interface is still under construction as the user interface itself is also under construction.  One can have a look at the [[advanced configuration|3.-advanced-configuration]] if they want to use the XML configuration for configuring the sequencer
