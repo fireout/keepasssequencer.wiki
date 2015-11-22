@@ -3,7 +3,8 @@ Welcome to the keepasssequencer wiki!
 keepasssequencer is a word sequence generator for keepass.  It basically allows for generating a password based on randomly selected words.
 
 #Source Status
-IOC is the most up to date, usable, branch.  It should be merge to master as soon as more tests are completed.
+Repo should be organized using [gitflow](http://nvie.com/posts/a-successful-git-branching-model/) as much as possible.
+As of November 2015, feature/UI will be merge into develop next
 
 #Documentation
 Installing the word sequencer is simple. Follow the [[installation instruction|installation]] for more details.
