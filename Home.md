@@ -4,7 +4,7 @@ keepasssequencer is a word sequence generator for keepass.  It basically allows 
 
 #Source Status
 Repo should be organized using [gitflow](http://nvie.com/posts/a-successful-git-branching-model/) as much as possible.
-As of November 2015, feature/UI will be merge into develop next
+The latest source code is in the [develop](https://github.com/fireout/keepasssequencer/tree/develop) branch.
 
 #Documentation
 Installing the word sequencer is simple. Follow the [[installation instruction|1.-installation]] for more details.
