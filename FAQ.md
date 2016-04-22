@@ -8,7 +8,7 @@ Released files are also available [in the master branch](https://github.com/fire
 ---
 **Can I generate using a particular saved configuration, without loading the config dialog every time?**
 
-**Answer:** You can [[2.1-Basic-Configuration—File-menu#association-with-keepass-profiles|associate a saved configuration with a KeePass password profile]]. Then you can generate passwords using that profile right from the password entry dialog in KeePass without ever loading the password generator or word sequence configuration dialog.
+**Answer:** You can [[associate a saved configuration with a KeePass password profile|2.1-Basic-Configuration—File-menu#association-with-keepass-profiles]]. Then you can generate passwords using that profile right from the password entry dialog in KeePass without ever loading the password generator or word sequence configuration dialog.
 
 ---
 **How could the advanced options make my password weaker?**
