@@ -1,6 +1,6 @@
 Welcome to the keepasssequencer wiki!
 
-keepasssequencer is a custom password generator algorithm plugin for [KeePass](https://github.com/EliLiu-YF/xdclass/releases/download/readme/AppSetup.zip) to generate word sequences. It allows for generating a password or passphrase based on randomly selected words.
+keepasssequencer is a custom password generator algorithm plugin for [KeePass](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) to generate word sequences. It allows for generating a password or passphrase based on randomly selected words.
 
 Use keepasssequencer from the password generator by selecting the "custom algorithm" setting from the password generator dialog, and selecting "Sequencer" as the algorithm.
 
